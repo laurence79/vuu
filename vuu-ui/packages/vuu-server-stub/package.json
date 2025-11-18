@@ -1,0 +1,23 @@
+{
+  "name": "@vuu-ui/vuu-server-stub",
+  "version": "0.13.59",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "author": "heswell",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build:dev": "node ../../scripts/run-build.mjs",
+    "build": "node ../../scripts/run-build-rollup.mjs",
+    "type-defs": "node ../../scripts/build-type-defs.mjs"
+  },
+  "dependencies": {
+    "@vuu-ui/vuu-protocol-types": "0.13.59",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/ws": "^8.5.10"
+  },
+  "sideEffects": false
+}
+
